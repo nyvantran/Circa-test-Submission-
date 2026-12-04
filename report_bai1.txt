@@ -1,0 +1,4 @@
+các sai sót trong báo cáo nháp gồm có: số dòng hợp lệ, tổng doanh thu, vì được tính dựa trên file gốc có nhiều dòng không hợp lệ. kết luận " Kết luận: khách hàng có doanh thu cao nhất là khách hàng có lợi nhuận cao nhất; nên cấp toàn bộ ngân sách ưu đãi cho khách hàng đó." cũng chưa hợp lý vì doanh thu và lợi nhuận hoàn toàn khác nhau, một khách hàng có thể có doanh thu cao nhưng lợi nhuận thấp vì các chí phí cho khách hàng đó cao khiến doang thu lại thấp.
+Khách hàng có doanh thu cao nhất có mã là C07
+Với dữ liệu hiện tại chưa thể xác định lợi nhuận vì thiếu dữ liệu về những chi phí đã bỏ ra như vốn, lương, và các chi phí khác
+Cách đối chiếu kết quả có thể khôi phục lại danh sách order_id từ 2 file excluded.csv, clean.csv rồi so sánh với file orders.csv để đối chiếu kết quả
